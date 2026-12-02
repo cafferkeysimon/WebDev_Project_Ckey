@@ -16,8 +16,8 @@ document.getElementById("contactForm").addEventListener("submit", function(event
     document.getElementById("detailsError").textContent = "";
     document.getElementById("formSuccess").textContent = "";
 
-    if (name.length < 2) {
-        document.getElementById("nameError").textContent = "Please enter your name (at least 2 characters).";
+    if (name === "") {
+        document.getElementById("nameError").textContent = "Please enter your name.";
         isValid = false;
     }
 
@@ -25,7 +25,7 @@ document.getElementById("contactForm").addEventListener("submit", function(event
     document.getElementById("emailError").textContent = "Please enter a valid email address.";
     isValid = false;
     }
-    
+
     if (service === "") {
         document.getElementById("serviceError").textContent = "Please select a service.";
         isValid = false;
@@ -33,11 +33,6 @@ document.getElementById("contactForm").addEventListener("submit", function(event
 
     if (inquiryType === "") {
         document.getElementById("inquiryError").textContent = "Please select an inquiry type.";
-        isValid = false;
-    }
-
-    if (details.length < 10) {
-        document.getElementById("detailsError").textContent = "Please enter at least 10 characters in Additional Details.";
         isValid = false;
     }
 
