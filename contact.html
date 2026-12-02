@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="Style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Enchanted Locks</title>
+</head>
+<body>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Contact Enchanted Locks</h1>
+        <p>Have a question or ready to book an appointment? Fill out the form below and Nina's team will get back to you soon!</p>
+
+        <form id="contactForm" novalidate>
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required minlength="2">
+                <span class="error-message" id="nameError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+                <span class="error-message" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="service">Service:</label>
+                <select id="service" name="service" required>
+                    <option value="">-- Please choose a service --</option>
+                    <option value="Hair">Hair</option>
+                    <option value="Nails">Nails</option>
+                    <option value="Makeup">Makeup</option>
+                    <option value="Other">Other</option>
+                </select>
+                <span class="error-message" id="serviceError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="inquiryType">Inquiry Type:</label>
+                <select id="inquiryType" name="inquiryType" required>
+                    <option value="">-- Please choose an inquiry type --</option>
+                    <option value="booking">Booking</option>
+                    <option value="product recommendations">Product Recommendations</option>
+                    <option value="general questions">General Questions</option>
+                </select>
+                <span class="error-message" id="inquiryError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="details">Additional Details:</label>
+                <textarea id="details" name="details" rows="5" required minlength="10"></textarea>
+                <span class="error-message" id="detailsError"></span>
+            </div>
+
+            <button type="submit">Send Message</button>
+            <p id="formSuccess" class="success-message"></p>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
